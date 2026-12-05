@@ -3,17 +3,18 @@ name: "yifan-pixel-hotspot-workbench"
 display_name: "热点监控工作台"
 display_name_en: "Music and Trends Workbench"
 description: "当用户想追踪音乐、全网话题、热门视频或 AI 资讯时，生成带日期归档的像素风工作台。"
-description_zh: "当用户想追踪音乐、全网话题、热门视频或 AI 资讯时，生成带日期归档的像素风工作台。 #大冰的小屋"
+description_zh: "当用户想追踪音乐、全网话题、热门视频或 AI 资讯时，生成带日期归档的像素风工作台。 #大冰小屋"
 description_en: "Build a dated pixel-art dashboard for music charts, trending topics, videos and AI news."
 examples_zh: ["跑一份今天的热点日报，单列 AI 资讯。"]
 examples_en: ["Build today’s trends dashboard with a separate AI news section."]
 version: "1.0.1"
+tags: ["大冰小屋"]
 author: "mzwmw2v484-commits"
 ---
 
 # 热点监控工作台
 
-标签：#大冰的小屋
+标签：#大冰小屋
 
 需要 Python 3.9 或更高版本和网络。以本技能所在目录为脚本命令的工作目录，将生成文件写入用户选择的工作区。
 

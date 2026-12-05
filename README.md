@@ -35,4 +35,4 @@
 
 [完整使用手册](docs/guide.md) · [Skill 说明](SKILL.md) · [发布与下载](https://github.com/mzwmw2v484-commits/yifan-pixel-hotspot-workbench/releases/latest)
 
-**#大冰的小屋**
+**#大冰小屋**

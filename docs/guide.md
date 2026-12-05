@@ -56,4 +56,4 @@ python3 scripts/workbench.py list --workspace "$workspace"
 
 输出的 `热点监控工作台.html` 可以直接用浏览器打开。以后只想改外观，可以在工作目录放入导出的 `工作台风格.json`，再运行 `python3 scripts/workbench.py rebuild --workspace "$workspace"` 重建页面。[归档字段与模板说明](../references/workbench.md)
 
-[返回项目首页](../README.md) · **#大冰的小屋**
+[返回项目首页](../README.md) · **#大冰小屋**
